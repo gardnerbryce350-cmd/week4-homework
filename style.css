@@ -1,0 +1,175 @@
+/* General website styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main heading */
+h1 {
+    color: #1d3557;
+    text-align: center;
+    font-size: 36px;
+}
+
+/* Section headings */
+h2 {
+    color: #457b9d;
+    border-bottom: 2px solid #457b9d;
+    padding-bottom: 8px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Student name */
+.student-name {
+    color: #81e751;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    margin: 10px auto 20px;
+    border: 2px solid #e76f51;
+    width: fit-content;
+    position: relative;
+}
+
+/* Navigation */
+nav {
+    background-color: #1d3557;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4a261;
+}
+
+/* Creative inspiration image */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border: 4px solid #457b9d;
+    border-radius: 12px;
+}
+
+/* Interests list */
+ul {
+    background-color: white;
+    padding: 25px 40px;
+    border: 2px solid #457b9d;
+    margin: 20px;
+}
+
+/* Individual list items */
+li {
+    font-size: 17px;
+    padding: 8px;
+}
+
+/* Subheadings */
+h3 {
+    color: #e76f51;
+    font-size: 23px;
+}
+
+/* Website navigation links */
+nav a {
+    display: inline-block;
+    padding: 10px;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: #f4a261;
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    nav li {
+        display: block;
+        margin: 8px;
+    }
+}
+
+/* Float example */
+h3 {
+    position: relative;
+    margin-top: 25px;
+}
+
+/* CSS combinator: descendant selector */
+nav a {
+    transition: color 0.3s ease;
+}
+
+/* CSS combinator: child selector */
+nav {
+    background-color: #1d3557;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Positioning example */
+.student-name {
+    position: relative;
+    left: 0;
+}
+
+/* Float example for images */
+img {
+    float: none;
+    clear: both;
+}
